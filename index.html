@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YourProduct - Features</title>
+    <link rel="stylesheet" href="assets/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <h1 class="site-title">YourProduct</h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <section class="hero">
+        <div class="container">
+            <h2>Discover What Makes Us Powerful</h2>
+            <p>Our features help you grow, scale, and succeed.</p>
+            <a href="#" class="cta-btn">Get Started</a>
+        </div>
+    </section>
+    <section id="features" class="features-section">
+        <div class="container">
+            <h2>Key Features</h2>
+            <div class="feature-filter">
+                <label for="feature-category">Filter by category:</label>
+                <select id="feature-category">
+                    <option value="all">All</option>
+                    <option value="productivity">Productivity</option>
+                    <option value="security">Security</option>
+                    <option value="support">Support</option>
+                </select>
+            </div>
+            <div class="features-grid" id="features-grid">
+                <!-- Feature cards will be injected by JS -->
+            </div>
+        </div>
+    </section>
+    <section class="why-choose-us">
+        <div class="container">
+            <h2>Why Choose Us</h2>
+            <ul class="benefits-list">
+                <li><i class="fa-solid fa-rocket"></i> Fast Deployment</li>
+                <li><i class="fa-solid fa-headset"></i> 24/7 Support</li>
+                <li><i class="fa-solid fa-layer-group"></i> Highly Scalable</li>
+                <li><i class="fa-solid fa-shield-halved"></i> Secure & Reliable</li>
+            </ul>
+        </div>
+    </section>
+    <footer>
+        <div class="container footer-container">
+            <nav>
+                <ul class="footer-nav">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="social-icons">
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+            <p class="copyright">&copy; 2025 YourProduct. All rights reserved.</p>
+        </div>
+        <button id="scrollToTop" title="Scroll to top"><i class="fa-solid fa-arrow-up"></i></button>
+    </footer>
+    <script src="assets/script.js"></script>
+</body>
+</html>
